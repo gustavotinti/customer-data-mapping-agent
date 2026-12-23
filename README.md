@@ -1,5 +1,7 @@
 # customer-data-mapping-agent
 
+[![ci](https://github.com/gustavotinti/customer-data-mapping-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/gustavotinti/customer-data-mapping-agent/actions/workflows/ci.yml) ![Node 24](https://img.shields.io/badge/node-24-5FA04E?logo=nodedotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![License: MIT](https://img.shields.io/badge/license-MIT-blue)
+
 Maps a customer's **messy CSV export** to a clean target schema. It proposes which column feeds each field, with a confidence and a reason, normalizes values, **quarantines bad rows with an explanation**, and **stops for human review** before anything is imported.
 
 This is the first week of most integration and forward-deployed engagements: the customer sends an export from their CRM or spreadsheet, the headers are in Portuguese, dates are day-first, money is `R$ 1.299,90`, and a few rows are wrong. The job is to load what is good, explain what is not, and never guess silently.
