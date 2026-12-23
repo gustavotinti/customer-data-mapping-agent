@@ -1,0 +1,14 @@
+{
+  "name": "customer-data-mapping-agent",
+  "version": "1.0.0",
+  "description": "Maps a customer's messy CSV export to a target schema: proposes column mappings with confidence and reasons, normalizes values, quarantines bad rows, and stops for human review before importing.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "test": "node --test \"test/*.test.ts\"",
+    "demo": "node src/cli.ts data/acme-export.csv",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": { "typescript": "5.9.3", "@types/node": "24.10.1" }
+}

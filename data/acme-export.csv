@@ -1,0 +1,8 @@
+Cod Cliente;Nome Completo;Contato Email;Celular;Data Cadastro;Valor Mensal;Plano;Obs
+C-001;Ana  Souza;ana@acme.com.br;(41) 99870-1111;03/02/2024;R$ 1.299,90;Pro;cliente antigo
+C-002;Bruno Lima;bruno@acme.com.br;41 3333-2222;2024-05-17;R$ 89,90;free;
+C-003;Carla Dias;carla(at)acme.com.br;+55 11 98888-3333;17/05/2024;R$ 499,00;Business;email digitado errado
+C-004;"Diego, Ltda";diego@diego.com;11999994444;31/02/2024;R$ 2.500,00;Enterprise;data invalida
+C-005;Eva Rocha;eva@acme.com.br;;12/12/2025;R$ 0,00;Gold;plano que nao existe
+C-002;Bruno Lima;bruno@acme.com.br;41 3333-2222;2024-05-17;R$ 89,90;free;linha repetida
+;Fabio Nunes;fabio@acme.com.br;41 98765-4321;01/01/2026;R$ 150,00;pro;sem codigo
